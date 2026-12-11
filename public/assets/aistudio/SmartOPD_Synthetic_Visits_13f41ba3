@@ -1,0 +1,501 @@
+Visit_ID,Visit_Date,Department,Visit_Type,Appointment_Time,Arrival_Time,Registration_Start,Registration_End,Consultation_Start,Consultation_End,Exit_Time,Registration_Wait_Min,Registration_Process_Min,Consultation_Wait_Min,Consultation_Duration_Min,Total_TAT_Min,Satisfaction_Score,Appointment_Status
+OPD001,2026-12-07,Orthopaedics,Appointment,09:00,09:00,09:00,09:06,09:06,09:16,09:26,0,6,0,10,26,5,On time
+OPD002,2026-12-07,Orthopaedics,Walk-in,,09:02,09:02,09:09,09:16,09:29,09:39,0,7,7,13,37,4,Not applicable
+OPD003,2026-12-07,Dermatology,Walk-in,,09:12,09:12,09:16,09:16,09:26,09:32,0,4,0,10,20,4,Not applicable
+OPD004,2026-12-07,General Medicine,Appointment,09:11,09:16,09:16,09:23,09:23,09:36,09:39,0,7,0,13,23,4,On time
+OPD005,2026-12-07,Paediatrics,Appointment,09:30,09:23,09:23,09:26,09:26,09:38,09:48,0,3,0,12,25,5,On time
+OPD006,2026-12-07,Orthopaedics,Walk-in,,09:27,09:27,09:30,09:30,09:42,09:46,0,3,0,12,19,5,Not applicable
+OPD007,2026-12-07,General Medicine,Appointment,09:46,09:28,09:28,09:31,09:36,09:48,09:52,0,3,5,12,24,5,Early outside window
+OPD008,2026-12-07,Paediatrics,Walk-in,,09:28,09:30,09:36,09:38,09:46,09:52,2,6,2,8,24,4,Not applicable
+OPD009,2026-12-07,General Medicine,Walk-in,,09:29,09:31,09:38,09:48,09:56,10:05,2,7,10,8,36,4,Not applicable
+OPD010,2026-12-07,Gynaecology,Appointment,09:25,09:35,09:36,09:41,09:41,09:50,09:58,1,5,0,9,23,5,On time
+OPD011,2026-12-07,Paediatrics,Walk-in,,09:35,09:38,09:44,09:46,09:55,10:02,3,6,2,9,27,5,Not applicable
+OPD012,2026-12-07,General Medicine,Walk-in,,09:36,09:41,09:46,09:56,10:04,10:07,5,5,10,8,31,5,Not applicable
+OPD013,2026-12-07,Paediatrics,Appointment,09:18,09:39,09:44,09:51,09:55,10:07,10:11,5,7,4,12,32,4,Late
+OPD014,2026-12-07,Paediatrics,Walk-in,,09:40,09:46,09:53,10:07,10:17,10:22,6,7,14,10,42,4,Not applicable
+OPD015,2026-12-07,Paediatrics,Appointment,09:33,09:40,09:51,09:54,10:17,10:26,10:34,11,3,23,9,54,4,On time
+OPD016,2026-12-07,Orthopaedics,Walk-in,,09:45,09:53,09:59,09:59,10:11,10:18,8,6,0,12,33,3,Not applicable
+OPD017,2026-12-07,Orthopaedics,Walk-in,,09:54,09:54,10:01,10:11,10:21,10:25,0,7,10,10,31,4,Not applicable
+OPD018,2026-12-07,Dermatology,Appointment,10:04,09:54,09:59,10:04,10:04,10:12,10:16,5,5,0,8,22,5,On time
+OPD019,2026-12-07,Gynaecology,Appointment,10:16,09:56,10:01,10:06,10:06,10:16,10:22,5,5,0,10,26,5,Early outside window
+OPD020,2026-12-07,Orthopaedics,Appointment,10:10,10:03,10:04,10:08,10:21,10:34,10:41,1,4,13,13,38,5,On time
+OPD021,2026-12-07,Orthopaedics,Walk-in,,10:04,10:06,10:11,10:34,10:42,10:46,2,5,23,8,42,5,Not applicable
+OPD022,2026-12-07,General Medicine,Appointment,10:03,10:07,10:08,10:13,10:13,10:21,10:24,1,5,0,8,17,5,On time
+OPD023,2026-12-07,Orthopaedics,Walk-in,,10:07,10:11,10:16,10:42,10:51,11:01,4,5,26,9,54,5,Not applicable
+OPD024,2026-12-07,Dermatology,Walk-in,,10:07,10:13,10:20,10:20,10:28,10:32,6,7,0,8,25,4,Not applicable
+OPD025,2026-12-07,Gynaecology,Walk-in,,10:08,10:16,10:20,10:20,10:32,10:35,8,4,0,12,27,5,Not applicable
+OPD026,2026-12-07,Orthopaedics,Walk-in,,10:15,10:20,10:27,10:51,11:03,11:08,5,7,24,12,53,5,Not applicable
+OPD027,2026-12-07,Gynaecology,Appointment,10:14,10:16,10:20,10:24,10:32,10:40,10:47,4,4,8,8,31,3,On time
+OPD028,2026-12-07,General Medicine,Walk-in,,10:20,10:24,10:29,10:29,10:38,10:44,4,5,0,9,24,4,Not applicable
+OPD029,2026-12-07,Gynaecology,Walk-in,,10:27,10:27,10:32,10:40,10:52,11:01,0,5,8,12,34,4,Not applicable
+OPD030,2026-12-07,Orthopaedics,Appointment,10:33,10:32,10:32,10:36,11:03,11:12,11:17,0,4,27,9,45,3,On time
+OPD031,2026-12-07,General Medicine,Walk-in,,10:37,10:37,10:41,10:41,10:54,11:02,0,4,0,13,25,5,Not applicable
+OPD032,2026-12-07,Orthopaedics,Appointment,10:57,10:38,10:38,10:42,11:12,11:22,11:27,0,4,30,10,49,3,Early outside window
+OPD033,2026-12-07,Paediatrics,Walk-in,,10:41,10:41,10:47,10:47,10:55,11:05,0,6,0,8,24,5,Not applicable
+OPD034,2026-12-07,Paediatrics,Walk-in,,10:42,10:42,10:46,10:55,11:06,11:14,0,4,9,11,32,4,Not applicable
+OPD035,2026-12-07,Paediatrics,Appointment,11:05,10:48,10:48,10:52,11:06,11:15,11:18,0,4,14,9,30,4,Early outside window
+OPD036,2026-12-07,Orthopaedics,Walk-in,,10:49,10:49,10:55,11:22,11:32,11:39,0,6,27,10,50,3,Not applicable
+OPD037,2026-12-07,Dermatology,Walk-in,,10:51,10:52,10:57,10:57,11:07,11:16,1,5,0,10,25,5,Not applicable
+OPD038,2026-12-07,Orthopaedics,Walk-in,,10:56,10:56,10:59,11:32,11:40,11:47,0,3,33,8,51,4,Not applicable
+OPD039,2026-12-07,Gynaecology,Walk-in,,10:57,10:57,11:04,11:04,11:14,11:17,0,7,0,10,20,4,Not applicable
+OPD040,2026-12-07,General Medicine,Appointment,10:54,10:59,10:59,11:06,11:06,11:17,11:25,0,7,0,11,26,5,On time
+OPD041,2026-12-07,Orthopaedics,Walk-in,,11:06,11:06,11:13,11:40,11:52,11:56,0,7,27,12,50,5,Not applicable
+OPD042,2026-12-07,General Medicine,Walk-in,,11:07,11:07,11:14,11:17,11:26,11:33,0,7,3,9,26,4,Not applicable
+OPD043,2026-12-07,Orthopaedics,Walk-in,,11:08,11:13,11:19,11:52,12:00,12:06,5,6,33,8,58,4,Not applicable
+OPD044,2026-12-07,Orthopaedics,Appointment,11:23,11:09,11:14,11:20,12:00,12:08,12:16,5,6,40,8,67,3,On time
+OPD045,2026-12-07,General Medicine,Walk-in,,11:09,11:19,11:22,11:26,11:39,11:46,10,3,4,13,37,4,Not applicable
+OPD046,2026-12-07,Paediatrics,Walk-in,,11:10,11:20,11:26,11:26,11:36,11:45,10,6,0,10,35,4,Not applicable
+OPD047,2026-12-07,Paediatrics,Walk-in,,11:15,11:22,11:29,11:36,11:45,11:51,7,7,7,9,36,5,Not applicable
+OPD048,2026-12-07,Paediatrics,Appointment,11:31,11:17,11:26,11:32,11:45,11:58,12:03,9,6,13,13,46,4,On time
+OPD049,2026-12-07,General Medicine,Appointment,11:11,11:17,11:29,11:35,11:39,11:51,11:54,12,6,4,12,37,4,On time
+OPD050,2026-12-07,Orthopaedics,Appointment,11:25,11:21,11:32,11:36,12:08,12:19,12:27,11,4,32,11,66,4,On time
+OPD051,2026-12-07,Dermatology,Walk-in,,11:23,11:35,11:41,11:41,11:54,12:00,12,6,0,13,37,5,Not applicable
+OPD052,2026-12-07,Orthopaedics,Walk-in,,11:25,11:36,11:40,12:19,12:32,12:36,11,4,39,13,71,3,Not applicable
+OPD053,2026-12-07,General Medicine,Walk-in,,11:29,11:40,11:47,11:51,12:04,12:12,11,7,4,13,43,3,Not applicable
+OPD054,2026-12-07,Orthopaedics,Walk-in,,11:29,11:41,11:45,12:32,12:45,12:52,12,4,47,13,83,3,Not applicable
+OPD055,2026-12-07,General Medicine,Walk-in,,11:32,11:45,11:49,12:04,12:13,12:16,13,4,15,9,44,3,Not applicable
+OPD056,2026-12-07,Orthopaedics,Appointment,11:36,11:32,11:47,11:51,12:45,12:56,13:00,15,4,54,11,88,4,On time
+OPD057,2026-12-07,Paediatrics,Walk-in,,11:40,11:49,11:56,11:58,12:07,12:16,9,7,2,9,36,5,Not applicable
+OPD058,2026-12-07,Paediatrics,Walk-in,,11:40,11:51,11:57,12:07,12:16,12:21,11,6,10,9,41,3,Not applicable
+OPD059,2026-12-07,General Medicine,Appointment,11:29,11:43,11:56,11:59,12:13,12:24,12:30,13,3,14,11,47,5,On time
+OPD060,2026-12-07,Paediatrics,Appointment,11:26,11:44,11:57,12:00,12:16,12:28,12:34,13,3,16,12,50,5,Late
+OPD061,2026-12-07,General Medicine,Walk-in,,11:44,11:59,12:03,12:24,12:35,12:43,15,4,21,11,59,5,Not applicable
+OPD062,2026-12-07,General Medicine,Walk-in,,11:47,12:00,12:07,12:35,12:48,12:57,13,7,28,13,70,4,Not applicable
+OPD063,2026-12-07,General Medicine,Appointment,11:57,11:54,12:03,12:07,12:48,13:01,13:11,9,4,41,13,77,3,On time
+OPD064,2026-12-07,Paediatrics,Appointment,12:02,11:54,12:07,12:11,12:28,12:41,12:48,13,4,17,13,54,5,On time
+OPD065,2026-12-07,Gynaecology,Walk-in,,11:54,12:07,12:11,12:11,12:21,12:31,13,4,0,10,37,3,Not applicable
+OPD066,2026-12-07,General Medicine,Walk-in,,12:00,12:11,12:16,13:01,13:10,13:17,11,5,45,9,77,3,Not applicable
+OPD067,2026-12-07,Gynaecology,Appointment,11:47,12:04,12:11,12:16,12:21,12:33,12:37,7,5,5,12,33,4,Late
+OPD068,2026-12-07,Orthopaedics,Walk-in,,12:14,12:16,12:20,12:56,13:07,13:12,2,4,36,11,58,4,Not applicable
+OPD069,2026-12-07,Dermatology,Walk-in,,12:17,12:17,12:20,12:20,12:31,12:40,0,3,0,11,23,5,Not applicable
+OPD070,2026-12-07,General Medicine,Appointment,11:58,12:20,12:20,12:27,13:10,13:21,13:30,0,7,43,11,70,3,Late
+OPD071,2026-12-07,General Medicine,Appointment,12:32,12:21,12:21,12:27,13:21,13:32,13:35,0,6,54,11,74,4,On time
+OPD072,2026-12-07,Dermatology,Appointment,12:22,12:28,12:28,12:34,12:34,12:42,12:50,0,6,0,8,22,5,On time
+OPD073,2026-12-07,Paediatrics,Walk-in,,12:32,12:32,12:38,12:41,12:53,12:59,0,6,3,12,27,5,Not applicable
+OPD074,2026-12-07,Dermatology,Appointment,12:38,12:32,12:34,12:38,12:42,12:52,13:01,2,4,4,10,29,4,On time
+OPD075,2026-12-07,Orthopaedics,Walk-in,,12:39,12:39,12:45,13:07,13:17,13:26,0,6,22,10,47,4,Not applicable
+OPD076,2026-12-07,Gynaecology,Walk-in,,12:41,12:41,12:47,12:47,12:56,12:59,0,6,0,9,18,5,Not applicable
+OPD077,2026-12-07,General Medicine,Appointment,12:30,12:50,12:50,12:57,13:32,13:44,13:47,0,7,35,12,57,5,Late
+OPD078,2026-12-07,Paediatrics,Walk-in,,13:01,13:01,13:05,13:05,13:16,13:21,0,4,0,11,20,4,Not applicable
+OPD079,2026-12-07,Gynaecology,Appointment,12:49,13:01,13:01,13:06,13:06,13:17,13:25,0,5,0,11,24,5,On time
+OPD080,2026-12-07,Gynaecology,Appointment,13:10,13:18,13:18,13:23,13:23,13:33,13:42,0,5,0,10,24,5,On time
+OPD081,2026-12-07,Paediatrics,Appointment,12:58,13:22,13:22,13:27,13:27,13:35,13:45,0,5,0,8,23,4,Late
+OPD082,2026-12-07,General Medicine,Appointment,13:48,13:32,13:32,13:37,13:44,13:53,13:57,0,5,7,9,25,4,Early outside window
+OPD083,2026-12-07,General Medicine,Walk-in,,13:35,13:35,13:38,13:53,14:02,14:08,0,3,15,9,33,3,Not applicable
+OPD084,2026-12-07,Gynaecology,Walk-in,,14:01,14:01,14:08,14:08,14:17,14:23,0,7,0,9,22,5,Not applicable
+OPD085,2026-12-07,Dermatology,Walk-in,,14:04,14:04,14:10,14:10,14:23,14:27,0,6,0,13,23,5,Not applicable
+OPD086,2026-12-07,General Medicine,Walk-in,,14:05,14:08,14:14,14:14,14:27,14:34,3,6,0,13,29,5,Not applicable
+OPD087,2026-12-07,Orthopaedics,Walk-in,,14:15,14:15,14:19,14:19,14:31,14:35,0,4,0,12,20,5,Not applicable
+OPD088,2026-12-07,Gynaecology,Walk-in,,14:16,14:16,14:21,14:21,14:29,14:32,0,5,0,8,16,5,Not applicable
+OPD089,2026-12-07,General Medicine,Walk-in,,14:18,14:19,14:26,14:27,14:40,14:49,1,7,1,13,31,5,Not applicable
+OPD090,2026-12-07,Paediatrics,Appointment,14:06,14:25,14:25,14:29,14:29,14:37,14:43,0,4,0,8,18,5,Late
+OPD091,2026-12-07,Gynaecology,Appointment,14:30,14:33,14:33,14:40,14:40,14:48,14:51,0,7,0,8,18,5,On time
+OPD092,2026-12-07,General Medicine,Walk-in,,14:35,14:35,14:40,14:40,14:48,14:56,0,5,0,8,21,4,Not applicable
+OPD093,2026-12-07,General Medicine,Walk-in,,14:48,14:48,14:54,14:54,15:05,15:09,0,6,0,11,21,5,Not applicable
+OPD094,2026-12-07,General Medicine,Appointment,15:27,15:07,15:07,15:12,15:12,15:25,15:35,0,5,0,13,28,5,Early outside window
+OPD095,2026-12-07,Orthopaedics,Walk-in,,15:14,15:14,15:20,15:20,15:29,15:36,0,6,0,9,22,5,Not applicable
+OPD096,2026-12-07,Orthopaedics,Walk-in,,15:15,15:15,15:21,15:29,15:40,15:47,0,6,8,11,32,4,Not applicable
+OPD097,2026-12-07,Dermatology,Walk-in,,15:16,15:20,15:24,15:24,15:32,15:39,4,4,0,8,23,5,Not applicable
+OPD098,2026-12-07,General Medicine,Appointment,15:15,15:19,15:21,15:25,15:25,15:36,15:45,2,4,0,11,26,4,On time
+OPD099,2026-12-07,General Medicine,Appointment,15:32,15:26,15:26,15:32,15:36,15:46,15:51,0,6,4,10,25,5,On time
+OPD100,2026-12-07,Gynaecology,Walk-in,,15:28,15:28,15:33,15:33,15:43,15:51,0,5,0,10,23,5,Not applicable
+OPD101,2026-12-08,Gynaecology,Walk-in,,09:00,09:00,09:07,09:07,09:19,09:28,0,7,0,12,28,5,Not applicable
+OPD102,2026-12-08,Gynaecology,Walk-in,,09:08,09:08,09:13,09:19,09:28,09:34,0,5,6,9,26,5,Not applicable
+OPD103,2026-12-08,Paediatrics,Appointment,09:10,09:15,09:15,09:19,09:19,09:30,09:33,0,4,0,11,18,5,On time
+OPD104,2026-12-08,Paediatrics,Appointment,09:21,09:15,09:15,09:21,09:30,09:41,09:46,0,6,9,11,31,3,On time
+OPD105,2026-12-08,General Medicine,Walk-in,,09:18,09:19,09:23,09:23,09:35,09:43,1,4,0,12,25,4,Not applicable
+OPD106,2026-12-08,General Medicine,Walk-in,,09:18,09:21,09:27,09:35,09:43,09:53,3,6,8,8,35,3,Not applicable
+OPD107,2026-12-08,Paediatrics,Appointment,09:00,09:19,09:23,09:27,09:41,09:52,09:57,4,4,14,11,38,5,Late
+OPD108,2026-12-08,Orthopaedics,Appointment,09:36,09:20,09:27,09:32,09:32,09:42,09:51,7,5,0,10,31,3,Early outside window
+OPD109,2026-12-08,General Medicine,Walk-in,,09:25,09:27,09:32,09:43,09:56,10:05,2,5,11,13,40,4,Not applicable
+OPD110,2026-12-08,Dermatology,Walk-in,,09:29,09:32,09:38,09:38,09:50,09:53,3,6,0,12,24,4,Not applicable
+OPD111,2026-12-08,Gynaecology,Walk-in,,09:31,09:32,09:36,09:36,09:49,09:56,1,4,0,13,25,5,Not applicable
+OPD112,2026-12-08,Orthopaedics,Appointment,09:51,09:36,09:36,09:39,09:42,09:53,09:57,0,3,3,11,21,4,On time
+OPD113,2026-12-08,General Medicine,Walk-in,,09:38,09:38,09:44,09:56,10:05,10:12,0,6,12,9,34,3,Not applicable
+OPD114,2026-12-08,General Medicine,Appointment,09:33,09:40,09:40,09:43,10:05,10:15,10:18,0,3,22,10,38,4,On time
+OPD115,2026-12-08,General Medicine,Walk-in,,09:40,09:43,09:48,10:15,10:26,10:31,3,5,27,11,51,4,Not applicable
+OPD116,2026-12-08,General Medicine,Appointment,09:27,09:42,09:44,09:51,10:26,10:37,10:42,2,7,35,11,60,3,On time
+OPD117,2026-12-08,General Medicine,Walk-in,,09:44,09:48,09:51,10:37,10:49,10:58,4,3,46,12,74,3,Not applicable
+OPD118,2026-12-08,General Medicine,Appointment,09:39,09:50,09:51,09:57,10:49,11:01,11:06,1,6,52,12,76,4,On time
+OPD119,2026-12-08,Paediatrics,Appointment,10:10,09:53,09:53,09:58,09:58,10:09,10:16,0,5,0,11,23,4,Early outside window
+OPD120,2026-12-08,General Medicine,Appointment,09:33,09:54,09:57,10:03,11:01,11:11,11:16,3,6,58,10,82,4,Late
+OPD121,2026-12-08,Paediatrics,Walk-in,,09:57,09:58,10:03,10:09,10:21,10:28,1,5,6,12,31,5,Not applicable
+OPD122,2026-12-08,Orthopaedics,Walk-in,,09:59,10:03,10:08,10:08,10:19,10:26,4,5,0,11,27,5,Not applicable
+OPD123,2026-12-08,Paediatrics,Appointment,09:49,09:59,10:03,10:09,10:21,10:32,10:36,4,6,12,11,37,5,On time
+OPD124,2026-12-08,Gynaecology,Walk-in,,10:01,10:08,10:15,10:15,10:25,10:32,7,7,0,10,31,4,Not applicable
+OPD125,2026-12-08,Orthopaedics,Appointment,09:59,10:07,10:09,10:12,10:19,10:32,10:41,2,3,7,13,34,3,On time
+OPD126,2026-12-08,Orthopaedics,Appointment,10:20,10:07,10:12,10:19,10:32,10:45,10:48,5,7,13,13,41,5,On time
+OPD127,2026-12-08,General Medicine,Walk-in,,10:08,10:15,10:20,11:11,11:20,11:28,7,5,51,9,80,3,Not applicable
+OPD128,2026-12-08,General Medicine,Walk-in,,10:12,10:19,10:23,11:20,11:32,11:39,7,4,57,12,87,3,Not applicable
+OPD129,2026-12-08,General Medicine,Walk-in,,10:13,10:20,10:23,11:32,11:45,11:48,7,3,69,13,95,2,Not applicable
+OPD130,2026-12-08,Paediatrics,Walk-in,,10:13,10:23,10:29,10:32,10:40,10:48,10,6,3,8,35,4,Not applicable
+OPD131,2026-12-08,Paediatrics,Walk-in,,10:14,10:23,10:26,10:40,10:50,10:58,9,3,14,10,44,5,Not applicable
+OPD132,2026-12-08,Paediatrics,Walk-in,,10:16,10:26,10:30,10:50,10:59,11:04,10,4,20,9,48,4,Not applicable
+OPD133,2026-12-08,Paediatrics,Walk-in,,10:17,10:29,10:36,10:59,11:11,11:18,12,7,23,12,61,3,Not applicable
+OPD134,2026-12-08,Gynaecology,Walk-in,,10:18,10:30,10:35,10:35,10:46,10:53,12,5,0,11,35,4,Not applicable
+OPD135,2026-12-08,Gynaecology,Walk-in,,10:18,10:35,10:38,10:46,10:57,11:01,17,3,8,11,43,4,Not applicable
+OPD136,2026-12-08,Gynaecology,Appointment,10:54,10:44,10:44,10:48,10:57,11:10,11:19,0,4,9,13,35,4,On time
+OPD137,2026-12-08,Dermatology,Walk-in,,10:48,10:48,10:51,10:51,11:02,11:05,0,3,0,11,17,5,Not applicable
+OPD138,2026-12-08,Orthopaedics,Appointment,10:47,10:49,10:49,10:56,10:56,11:04,11:14,0,7,0,8,25,5,On time
+OPD139,2026-12-08,Orthopaedics,Walk-in,,10:52,10:52,10:59,11:04,11:15,11:23,0,7,5,11,31,3,Not applicable
+OPD140,2026-12-08,General Medicine,Walk-in,,10:53,10:56,11:00,11:45,11:56,11:59,3,4,45,11,66,3,Not applicable
+OPD141,2026-12-08,Gynaecology,Appointment,11:10,10:55,10:59,11:06,11:10,11:19,11:23,4,7,4,9,28,5,On time
+OPD142,2026-12-08,Paediatrics,Appointment,10:37,10:55,11:00,11:05,11:11,11:24,11:33,5,5,6,13,38,4,Late
+OPD143,2026-12-08,General Medicine,Walk-in,,10:56,11:05,11:08,11:56,12:04,12:11,9,3,48,8,75,4,Not applicable
+OPD144,2026-12-08,Dermatology,Walk-in,,10:59,11:06,11:09,11:09,11:17,11:23,7,3,0,8,24,5,Not applicable
+OPD145,2026-12-08,General Medicine,Walk-in,,11:00,11:08,11:14,12:04,12:15,12:23,8,6,50,11,83,4,Not applicable
+OPD146,2026-12-08,General Medicine,Appointment,11:20,11:19,11:19,11:26,12:15,12:28,12:33,0,7,49,13,74,2,On time
+OPD147,2026-12-08,Dermatology,Appointment,11:13,11:21,11:21,11:27,11:27,11:39,11:48,0,6,0,12,27,4,On time
+OPD148,2026-12-08,Paediatrics,Walk-in,,11:25,11:26,11:31,11:31,11:40,11:50,1,5,0,9,25,5,Not applicable
+OPD149,2026-12-08,General Medicine,Appointment,11:43,11:25,11:27,11:31,12:28,12:38,12:42,2,4,57,10,77,3,Early outside window
+OPD150,2026-12-08,Dermatology,Appointment,11:08,11:30,11:31,11:38,11:39,11:52,12:00,1,7,1,13,30,5,Late
+OPD151,2026-12-08,Dermatology,Walk-in,,11:30,11:31,11:36,11:52,12:01,12:05,1,5,16,9,35,5,Not applicable
+OPD152,2026-12-08,General Medicine,Appointment,11:48,11:32,11:36,11:39,12:38,12:51,12:57,4,3,59,13,85,2,Early outside window
+OPD153,2026-12-08,General Medicine,Appointment,11:15,11:32,11:38,11:41,12:51,13:01,13:07,6,3,70,10,95,2,Late
+OPD154,2026-12-08,Orthopaedics,Appointment,11:48,11:36,11:39,11:42,11:42,11:54,12:00,3,3,0,12,24,5,On time
+OPD155,2026-12-08,Orthopaedics,Walk-in,,11:38,11:41,11:45,11:54,12:04,12:09,3,4,9,10,31,3,Not applicable
+OPD156,2026-12-08,Orthopaedics,Appointment,11:49,11:40,11:42,11:47,12:04,12:13,12:18,2,5,17,9,38,4,On time
+OPD157,2026-12-08,Gynaecology,Appointment,11:23,11:40,11:45,11:49,11:49,11:57,12:00,5,4,0,8,20,4,Late
+OPD158,2026-12-08,Orthopaedics,Appointment,11:21,11:45,11:47,11:52,12:13,12:22,12:30,2,5,21,9,45,4,Late
+OPD159,2026-12-08,General Medicine,Appointment,11:50,11:49,11:49,11:54,13:01,13:09,13:14,0,5,67,8,85,2,On time
+OPD160,2026-12-08,Dermatology,Appointment,11:47,11:49,11:52,11:55,12:01,12:12,12:22,3,3,6,11,33,3,On time
+OPD161,2026-12-08,Gynaecology,Walk-in,,11:55,11:55,12:01,12:01,12:13,12:19,0,6,0,12,24,4,Not applicable
+OPD162,2026-12-08,General Medicine,Appointment,12:12,11:56,11:56,12:03,13:09,13:19,13:29,0,7,66,10,93,1,Early outside window
+OPD163,2026-12-08,General Medicine,Walk-in,,11:56,12:01,12:04,13:19,13:30,13:39,5,3,75,11,103,3,Not applicable
+OPD164,2026-12-08,General Medicine,Walk-in,,11:59,12:03,12:06,13:30,13:41,13:51,4,3,84,11,112,1,Not applicable
+OPD165,2026-12-08,Gynaecology,Walk-in,,11:59,12:04,12:07,12:13,12:23,12:28,5,3,6,10,29,4,Not applicable
+OPD166,2026-12-08,Orthopaedics,Walk-in,,12:05,12:06,12:10,12:22,12:32,12:40,1,4,12,10,35,5,Not applicable
+OPD167,2026-12-08,General Medicine,Appointment,12:10,12:06,12:07,12:14,13:41,13:53,14:00,1,7,87,12,114,3,On time
+OPD168,2026-12-08,General Medicine,Appointment,12:26,12:10,12:10,12:13,13:53,14:06,14:10,0,3,100,13,120,1,Early outside window
+OPD169,2026-12-08,General Medicine,Walk-in,,12:10,12:13,12:19,14:06,14:17,14:23,3,6,107,11,133,2,Not applicable
+OPD170,2026-12-08,Orthopaedics,Walk-in,,12:20,12:20,12:25,12:32,12:43,12:52,0,5,7,11,32,5,Not applicable
+OPD171,2026-12-08,Gynaecology,Walk-in,,12:23,12:23,12:26,12:26,12:36,12:45,0,3,0,10,22,5,Not applicable
+OPD172,2026-12-08,Orthopaedics,Appointment,13:02,12:44,12:44,12:49,12:49,12:59,13:04,0,5,0,10,20,5,Early outside window
+OPD173,2026-12-08,Paediatrics,Walk-in,,12:46,12:46,12:49,12:49,12:57,13:01,0,3,0,8,15,4,Not applicable
+OPD174,2026-12-08,Orthopaedics,Walk-in,,12:58,12:58,13:04,13:04,13:12,13:20,0,6,0,8,22,5,Not applicable
+OPD175,2026-12-08,Orthopaedics,Appointment,13:21,13:04,13:04,13:11,13:12,13:20,13:28,0,7,1,8,24,4,Early outside window
+OPD176,2026-12-08,Gynaecology,Walk-in,,13:08,13:08,13:14,13:14,13:24,13:33,0,6,0,10,25,4,Not applicable
+OPD177,2026-12-08,Orthopaedics,Appointment,13:06,13:09,13:11,13:16,13:20,13:32,13:39,2,5,4,12,30,3,On time
+OPD178,2026-12-08,Orthopaedics,Walk-in,,13:11,13:14,13:21,13:32,13:44,13:50,3,7,11,12,39,4,Not applicable
+OPD179,2026-12-08,Paediatrics,Walk-in,,13:22,13:22,13:28,13:28,13:37,13:41,0,6,0,9,19,5,Not applicable
+OPD180,2026-12-08,Paediatrics,Walk-in,,13:43,13:43,13:50,13:50,14:00,14:04,0,7,0,10,21,5,Not applicable
+OPD181,2026-12-08,Dermatology,Appointment,14:00,13:50,13:50,13:57,13:57,14:06,14:15,0,7,0,9,25,4,On time
+OPD182,2026-12-08,Orthopaedics,Walk-in,,13:52,13:52,13:59,13:59,14:12,14:19,0,7,0,13,27,4,Not applicable
+OPD183,2026-12-08,Paediatrics,Walk-in,,13:53,13:57,14:01,14:01,14:11,14:18,4,4,0,10,25,5,Not applicable
+OPD184,2026-12-08,Orthopaedics,Appointment,13:44,14:00,14:00,14:05,14:12,14:20,14:25,0,5,7,8,25,5,Late
+OPD185,2026-12-08,Orthopaedics,Walk-in,,14:06,14:06,14:09,14:20,14:29,14:32,0,3,11,9,26,4,Not applicable
+OPD186,2026-12-08,Orthopaedics,Walk-in,,14:08,14:08,14:15,14:29,14:38,14:47,0,7,14,9,39,5,Not applicable
+OPD187,2026-12-08,General Medicine,Walk-in,,14:12,14:12,14:18,14:18,14:28,14:33,0,6,0,10,21,5,Not applicable
+OPD188,2026-12-08,Orthopaedics,Appointment,14:29,14:18,14:18,14:23,14:38,14:51,14:59,0,5,15,13,41,3,On time
+OPD189,2026-12-08,General Medicine,Appointment,14:41,14:27,14:27,14:30,14:30,14:39,14:44,0,3,0,9,17,4,On time
+OPD190,2026-12-08,General Medicine,Walk-in,,14:27,14:27,14:30,14:39,14:49,14:59,0,3,9,10,32,5,Not applicable
+OPD191,2026-12-08,Paediatrics,Walk-in,,14:30,14:30,14:36,14:36,14:48,14:58,0,6,0,12,28,5,Not applicable
+OPD192,2026-12-08,Dermatology,Walk-in,,14:33,14:33,14:38,14:38,14:47,14:51,0,5,0,9,18,5,Not applicable
+OPD193,2026-12-08,Dermatology,Walk-in,,14:34,14:36,14:42,14:47,14:55,15:02,2,6,5,8,28,5,Not applicable
+OPD194,2026-12-08,Gynaecology,Walk-in,,14:46,14:46,14:53,14:53,15:06,15:13,0,7,0,13,27,4,Not applicable
+OPD195,2026-12-08,Paediatrics,Walk-in,,14:52,14:52,14:56,14:56,15:07,15:10,0,4,0,11,18,4,Not applicable
+OPD196,2026-12-08,Gynaecology,Appointment,14:35,14:52,14:53,14:57,15:06,15:16,15:22,1,4,9,10,30,4,Late
+OPD197,2026-12-08,Orthopaedics,Walk-in,,15:08,15:08,15:13,15:13,15:23,15:27,0,5,0,10,19,4,Not applicable
+OPD198,2026-12-08,Paediatrics,Walk-in,,15:13,15:13,15:19,15:19,15:32,15:41,0,6,0,13,28,5,Not applicable
+OPD199,2026-12-08,Paediatrics,Walk-in,,15:15,15:15,15:19,15:32,15:43,15:49,0,4,13,11,34,4,Not applicable
+OPD200,2026-12-08,Orthopaedics,Walk-in,,15:15,15:19,15:22,15:23,15:34,15:37,4,3,1,11,22,5,Not applicable
+OPD201,2026-12-09,Gynaecology,Walk-in,,09:10,09:10,09:14,09:14,09:25,09:35,0,4,0,11,25,4,Not applicable
+OPD202,2026-12-09,Paediatrics,Walk-in,,09:13,09:13,09:16,09:16,09:27,09:30,0,3,0,11,17,5,Not applicable
+OPD203,2026-12-09,Gynaecology,Appointment,09:00,09:16,09:16,09:20,09:25,09:35,09:44,0,4,5,10,28,5,Late
+OPD204,2026-12-09,Paediatrics,Walk-in,,09:20,09:20,09:24,09:27,09:39,09:48,0,4,3,12,28,5,Not applicable
+OPD205,2026-12-09,General Medicine,Walk-in,,09:21,09:21,09:24,09:24,09:36,09:44,0,3,0,12,23,4,Not applicable
+OPD206,2026-12-09,General Medicine,Appointment,09:20,09:21,09:24,09:31,09:36,09:48,09:51,3,7,5,12,30,5,On time
+OPD207,2026-12-09,Orthopaedics,Walk-in,,09:23,09:24,09:27,09:27,09:40,09:49,1,3,0,13,26,5,Not applicable
+OPD208,2026-12-09,General Medicine,Appointment,09:21,09:24,09:27,09:32,09:48,10:01,10:04,3,5,16,13,40,3,On time
+OPD209,2026-12-09,General Medicine,Appointment,09:38,09:26,09:31,09:36,10:01,10:10,10:14,5,5,25,9,48,4,On time
+OPD210,2026-12-09,General Medicine,Appointment,09:41,09:32,09:32,09:36,10:10,10:18,10:26,0,4,34,8,54,4,On time
+OPD211,2026-12-09,General Medicine,Walk-in,,09:33,09:36,09:40,10:18,10:31,10:41,3,4,38,13,68,4,Not applicable
+OPD212,2026-12-09,Dermatology,Appointment,09:56,09:36,09:36,09:40,09:40,09:49,09:53,0,4,0,9,17,5,Early outside window
+OPD213,2026-12-09,General Medicine,Appointment,09:15,09:38,09:40,09:43,10:31,10:41,10:47,2,3,48,10,69,3,Late
+OPD214,2026-12-09,Orthopaedics,Walk-in,,09:40,09:40,09:43,09:43,09:53,10:00,0,3,0,10,20,5,Not applicable
+OPD215,2026-12-09,General Medicine,Walk-in,,09:44,09:44,09:51,10:41,10:52,10:59,0,7,50,11,75,2,Not applicable
+OPD216,2026-12-09,Paediatrics,Walk-in,,10:03,10:03,10:07,10:07,10:17,10:25,0,4,0,10,22,4,Not applicable
+OPD217,2026-12-09,General Medicine,Appointment,10:02,10:04,10:04,10:09,10:52,11:02,11:06,0,5,43,10,62,4,On time
+OPD218,2026-12-09,Orthopaedics,Appointment,10:11,10:12,10:12,10:18,10:18,10:31,10:41,0,6,0,13,29,5,On time
+OPD219,2026-12-09,General Medicine,Appointment,10:10,10:12,10:12,10:16,11:02,11:13,11:23,0,4,46,11,71,3,On time
+OPD220,2026-12-09,General Medicine,Walk-in,,10:19,10:19,10:22,11:13,11:26,11:35,0,3,51,13,76,2,Not applicable
+OPD221,2026-12-09,Orthopaedics,Appointment,10:28,10:19,10:19,10:25,10:31,10:43,10:48,0,6,6,12,29,5,On time
+OPD222,2026-12-09,General Medicine,Appointment,10:19,10:24,10:24,10:29,11:26,11:34,11:38,0,5,57,8,74,3,On time
+OPD223,2026-12-09,Gynaecology,Walk-in,,10:24,10:25,10:30,10:30,10:41,10:50,1,5,0,11,26,5,Not applicable
+OPD224,2026-12-09,Paediatrics,Walk-in,,10:25,10:29,10:35,10:35,10:45,10:55,4,6,0,10,30,3,Not applicable
+OPD225,2026-12-09,Paediatrics,Walk-in,,10:25,10:30,10:35,10:45,10:57,11:06,5,5,10,12,41,4,Not applicable
+OPD226,2026-12-09,Gynaecology,Appointment,10:24,10:26,10:35,10:38,10:41,10:49,10:58,9,3,3,8,32,4,On time
+OPD227,2026-12-09,Dermatology,Walk-in,,10:27,10:35,10:38,10:38,10:47,10:57,8,3,0,9,30,3,Not applicable
+OPD228,2026-12-09,Paediatrics,Walk-in,,10:29,10:38,10:42,10:57,11:05,11:11,9,4,15,8,42,4,Not applicable
+OPD229,2026-12-09,Orthopaedics,Walk-in,,10:33,10:38,10:43,10:43,10:54,10:57,5,5,0,11,24,5,Not applicable
+OPD230,2026-12-09,General Medicine,Walk-in,,10:35,10:42,10:48,11:34,11:44,11:52,7,6,46,10,77,4,Not applicable
+OPD231,2026-12-09,Paediatrics,Walk-in,,10:36,10:43,10:46,11:05,11:17,11:22,7,3,19,12,46,4,Not applicable
+OPD232,2026-12-09,General Medicine,Walk-in,,10:38,10:46,10:52,11:44,11:54,12:01,8,6,52,10,83,3,Not applicable
+OPD233,2026-12-09,General Medicine,Walk-in,,10:39,10:48,10:51,11:54,12:02,12:07,9,3,63,8,88,4,Not applicable
+OPD234,2026-12-09,Paediatrics,Walk-in,,10:40,10:51,10:58,11:17,11:28,11:32,11,7,19,11,52,4,Not applicable
+OPD235,2026-12-09,Paediatrics,Walk-in,,10:44,10:52,10:57,11:28,11:41,11:51,8,5,31,13,67,3,Not applicable
+OPD236,2026-12-09,Dermatology,Walk-in,,10:48,10:57,11:04,11:04,11:14,11:24,9,7,0,10,36,4,Not applicable
+OPD237,2026-12-09,Orthopaedics,Walk-in,,10:52,10:58,11:01,11:01,11:10,11:14,6,3,0,9,22,5,Not applicable
+OPD238,2026-12-09,Paediatrics,Walk-in,,10:52,11:01,11:05,11:41,11:54,12:04,9,4,36,13,72,2,Not applicable
+OPD239,2026-12-09,Gynaecology,Appointment,11:29,11:09,11:09,11:14,11:14,11:27,11:35,0,5,0,13,26,4,Early outside window
+OPD240,2026-12-09,General Medicine,Appointment,11:07,11:13,11:13,11:20,12:02,12:14,12:21,0,7,42,12,68,3,On time
+OPD241,2026-12-09,Gynaecology,Walk-in,,11:14,11:14,11:18,11:27,11:37,11:43,0,4,9,10,29,4,Not applicable
+OPD242,2026-12-09,Dermatology,Walk-in,,11:14,11:18,11:22,11:22,11:31,11:37,4,4,0,9,23,5,Not applicable
+OPD243,2026-12-09,Orthopaedics,Appointment,11:26,11:22,11:22,11:25,11:25,11:35,11:43,0,3,0,10,21,5,On time
+OPD244,2026-12-09,Orthopaedics,Appointment,11:17,11:23,11:23,11:30,11:35,11:43,11:47,0,7,5,8,24,5,On time
+OPD245,2026-12-09,Gynaecology,Appointment,11:30,11:29,11:29,11:35,11:37,11:49,11:58,0,6,2,12,29,4,On time
+OPD246,2026-12-09,Gynaecology,Appointment,11:35,11:32,11:32,11:36,11:49,11:59,12:03,0,4,13,10,31,5,On time
+OPD247,2026-12-09,Dermatology,Walk-in,,11:33,11:35,11:42,11:42,11:52,11:57,2,7,0,10,24,5,Not applicable
+OPD248,2026-12-09,Orthopaedics,Appointment,11:16,11:34,11:36,11:40,11:43,11:54,11:57,2,4,3,11,23,5,Late
+OPD249,2026-12-09,General Medicine,Walk-in,,11:36,11:40,11:45,12:14,12:23,12:28,4,5,29,9,52,4,Not applicable
+OPD250,2026-12-09,Gynaecology,Appointment,11:21,11:41,11:42,11:46,11:59,12:09,12:16,1,4,13,10,35,4,Late
+OPD251,2026-12-09,Orthopaedics,Appointment,11:27,11:44,11:45,11:49,11:54,12:07,12:14,1,4,5,13,30,4,Late
+OPD252,2026-12-09,Orthopaedics,Walk-in,,11:45,11:46,11:53,12:07,12:19,12:23,1,7,14,12,38,4,Not applicable
+OPD253,2026-12-09,Paediatrics,Appointment,11:30,11:45,11:49,11:56,11:56,12:08,12:13,4,7,0,12,28,5,On time
+OPD254,2026-12-09,General Medicine,Walk-in,,11:45,11:53,12:00,12:23,12:31,12:34,8,7,23,8,49,3,Not applicable
+OPD255,2026-12-09,Dermatology,Appointment,12:03,11:47,11:56,11:59,11:59,12:12,12:19,9,3,0,13,32,4,Early outside window
+OPD256,2026-12-09,Paediatrics,Walk-in,,11:48,11:59,12:06,12:08,12:19,12:22,11,7,2,11,34,5,Not applicable
+OPD257,2026-12-09,Orthopaedics,Walk-in,,11:49,12:00,12:07,12:19,12:29,12:36,11,7,12,10,47,5,Not applicable
+OPD258,2026-12-09,Paediatrics,Appointment,11:43,11:49,12:06,12:10,12:19,12:32,12:41,17,4,9,13,52,5,On time
+OPD259,2026-12-09,Orthopaedics,Appointment,11:36,11:51,12:07,12:10,12:29,12:42,12:45,16,3,19,13,54,5,On time
+OPD260,2026-12-09,Dermatology,Walk-in,,11:51,12:10,12:16,12:16,12:27,12:37,19,6,0,11,46,4,Not applicable
+OPD261,2026-12-09,General Medicine,Appointment,11:48,11:53,12:10,12:15,12:31,12:43,12:48,17,5,16,12,55,4,On time
+OPD262,2026-12-09,General Medicine,Walk-in,,11:53,12:15,12:20,12:43,12:54,12:59,22,5,23,11,66,3,Not applicable
+OPD263,2026-12-09,Paediatrics,Walk-in,,11:55,12:16,12:23,12:32,12:44,12:48,21,7,9,12,53,4,Not applicable
+OPD264,2026-12-09,Gynaecology,Appointment,11:50,11:58,12:20,12:24,12:24,12:35,12:39,22,4,0,11,41,5,On time
+OPD265,2026-12-09,Orthopaedics,Walk-in,,11:59,12:23,12:27,12:42,12:51,12:55,24,4,15,9,56,3,Not applicable
+OPD266,2026-12-09,General Medicine,Walk-in,,12:04,12:24,12:29,12:54,13:05,13:14,20,5,25,11,70,3,Not applicable
+OPD267,2026-12-09,Paediatrics,Appointment,11:56,12:09,12:27,12:31,12:44,12:54,13:02,18,4,13,10,53,4,On time
+OPD268,2026-12-09,Orthopaedics,Appointment,12:25,12:19,12:29,12:35,12:51,13:03,13:13,10,6,16,12,54,4,On time
+OPD269,2026-12-09,General Medicine,Appointment,12:25,12:25,12:31,12:37,13:05,13:13,13:17,6,6,28,8,52,5,On time
+OPD270,2026-12-09,Paediatrics,Appointment,12:11,12:33,12:35,12:39,12:54,13:03,13:11,2,4,15,9,38,3,Late
+OPD271,2026-12-09,Gynaecology,Appointment,12:28,12:35,12:37,12:42,12:42,12:53,13:03,2,5,0,11,28,4,On time
+OPD272,2026-12-09,Dermatology,Walk-in,,12:39,12:39,12:42,12:42,12:53,12:58,0,3,0,11,19,5,Not applicable
+OPD273,2026-12-09,Paediatrics,Walk-in,,12:39,12:42,12:47,13:03,13:14,13:22,3,5,16,11,43,3,Not applicable
+OPD274,2026-12-09,General Medicine,Walk-in,,12:41,12:42,12:48,13:13,13:21,13:27,1,6,25,8,46,4,Not applicable
+OPD275,2026-12-09,Dermatology,Walk-in,,12:46,12:47,12:54,12:54,13:04,13:08,1,7,0,10,22,5,Not applicable
+OPD276,2026-12-09,Orthopaedics,Walk-in,,12:46,12:48,12:55,13:03,13:14,13:21,2,7,8,11,35,3,Not applicable
+OPD277,2026-12-09,General Medicine,Walk-in,,12:49,12:54,12:58,13:21,13:29,13:38,5,4,23,8,49,4,Not applicable
+OPD278,2026-12-09,Orthopaedics,Walk-in,,12:54,12:55,13:00,13:14,13:26,13:34,1,5,14,12,40,4,Not applicable
+OPD279,2026-12-09,Orthopaedics,Walk-in,,12:57,12:58,13:02,13:26,13:38,13:47,1,4,24,12,50,3,Not applicable
+OPD280,2026-12-09,Orthopaedics,Walk-in,,13:15,13:15,13:18,13:38,13:46,13:51,0,3,20,8,36,4,Not applicable
+OPD281,2026-12-09,General Medicine,Appointment,13:03,13:19,13:19,13:25,13:29,13:41,13:51,0,6,4,12,32,4,Late
+OPD282,2026-12-09,Paediatrics,Walk-in,,13:26,13:26,13:31,13:31,13:43,13:51,0,5,0,12,25,5,Not applicable
+OPD283,2026-12-09,Dermatology,Appointment,13:39,13:27,13:27,13:33,13:33,13:45,13:52,0,6,0,12,25,5,On time
+OPD284,2026-12-09,Gynaecology,Walk-in,,13:32,13:32,13:39,13:39,13:51,14:01,0,7,0,12,29,5,Not applicable
+OPD285,2026-12-09,Gynaecology,Walk-in,,13:32,13:33,13:39,13:51,13:59,14:07,1,6,12,8,35,4,Not applicable
+OPD286,2026-12-09,Orthopaedics,Appointment,13:55,13:36,13:39,13:42,13:46,13:57,14:04,3,3,4,11,28,4,Early outside window
+OPD287,2026-12-09,General Medicine,Walk-in,,14:04,14:04,14:11,14:11,14:22,14:29,0,7,0,11,25,5,Not applicable
+OPD288,2026-12-09,Paediatrics,Appointment,13:54,14:09,14:09,14:12,14:12,14:24,14:34,0,3,0,12,25,5,On time
+OPD289,2026-12-09,General Medicine,Walk-in,,14:10,14:11,14:15,14:22,14:35,14:41,1,4,7,13,31,3,Not applicable
+OPD290,2026-12-09,Orthopaedics,Walk-in,,14:14,14:14,14:21,14:21,14:34,14:38,0,7,0,13,24,5,Not applicable
+OPD291,2026-12-09,Gynaecology,Appointment,14:19,14:18,14:18,14:21,14:21,14:32,14:40,0,3,0,11,22,5,On time
+OPD292,2026-12-09,Paediatrics,Walk-in,,14:32,14:32,14:38,14:38,14:51,14:57,0,6,0,13,25,5,Not applicable
+OPD293,2026-12-09,Gynaecology,Walk-in,,14:38,14:38,14:45,14:45,14:57,15:07,0,7,0,12,29,4,Not applicable
+OPD294,2026-12-09,General Medicine,Walk-in,,14:49,14:49,14:53,14:53,15:05,15:11,0,4,0,12,22,5,Not applicable
+OPD295,2026-12-09,Orthopaedics,Appointment,14:52,14:57,14:57,15:03,15:03,15:15,15:24,0,6,0,12,27,5,On time
+OPD296,2026-12-09,General Medicine,Walk-in,,15:09,15:09,15:15,15:15,15:27,15:35,0,6,0,12,26,5,Not applicable
+OPD297,2026-12-09,Orthopaedics,Walk-in,,15:16,15:16,15:21,15:21,15:33,15:43,0,5,0,12,27,5,Not applicable
+OPD298,2026-12-09,General Medicine,Appointment,15:05,15:16,15:16,15:20,15:27,15:37,15:44,0,4,7,10,28,5,On time
+OPD299,2026-12-09,Orthopaedics,Walk-in,,15:17,15:20,15:25,15:33,15:46,15:52,3,5,8,13,35,5,Not applicable
+OPD300,2026-12-09,Orthopaedics,Walk-in,,15:21,15:21,15:26,15:46,15:57,16:05,0,5,20,11,44,4,Not applicable
+OPD301,2026-12-10,Paediatrics,Appointment,09:00,09:01,09:01,09:08,09:08,09:19,09:22,0,7,0,11,21,5,On time
+OPD302,2026-12-10,General Medicine,Appointment,09:03,09:02,09:02,09:09,09:09,09:19,09:28,0,7,0,10,26,5,On time
+OPD303,2026-12-10,Gynaecology,Appointment,09:24,09:15,09:15,09:20,09:20,09:31,09:36,0,5,0,11,21,5,On time
+OPD304,2026-12-10,General Medicine,Appointment,09:39,09:19,09:19,09:23,09:23,09:32,09:39,0,4,0,9,20,5,Early outside window
+OPD305,2026-12-10,Gynaecology,Walk-in,,09:20,09:20,09:26,09:31,09:39,09:48,0,6,5,8,28,5,Not applicable
+OPD306,2026-12-10,Paediatrics,Appointment,09:23,09:24,09:24,09:31,09:31,09:43,09:48,0,7,0,12,24,5,On time
+OPD307,2026-12-10,General Medicine,Walk-in,,09:28,09:28,09:33,09:33,09:42,09:50,0,5,0,9,22,4,Not applicable
+OPD308,2026-12-10,Dermatology,Appointment,09:39,09:30,09:31,09:37,09:37,09:47,09:51,1,6,0,10,21,5,On time
+OPD309,2026-12-10,Orthopaedics,Walk-in,,09:30,09:33,09:36,09:36,09:46,09:55,3,3,0,10,25,4,Not applicable
+OPD310,2026-12-10,Paediatrics,Walk-in,,09:34,09:36,09:39,09:43,09:52,09:58,2,3,4,9,24,5,Not applicable
+OPD311,2026-12-10,General Medicine,Walk-in,,09:35,09:37,09:41,09:42,09:52,09:59,2,4,1,10,24,4,Not applicable
+OPD312,2026-12-10,Orthopaedics,Walk-in,,09:39,09:39,09:43,09:46,09:55,09:59,0,4,3,9,20,5,Not applicable
+OPD313,2026-12-10,Orthopaedics,Appointment,09:40,09:40,09:41,09:45,09:55,10:08,10:14,1,4,10,13,34,4,On time
+OPD314,2026-12-10,Orthopaedics,Walk-in,,09:47,09:47,09:54,10:08,10:18,10:25,0,7,14,10,38,5,Not applicable
+OPD315,2026-12-10,Orthopaedics,Walk-in,,09:55,09:55,10:01,10:18,10:30,10:38,0,6,17,12,43,4,Not applicable
+OPD316,2026-12-10,Orthopaedics,Walk-in,,09:56,09:56,10:01,10:30,10:40,10:50,0,5,29,10,54,5,Not applicable
+OPD317,2026-12-10,General Medicine,Appointment,09:51,09:56,10:01,10:04,10:04,10:17,10:27,5,3,0,13,31,4,On time
+OPD318,2026-12-10,General Medicine,Walk-in,,10:00,10:01,10:06,10:17,10:27,10:36,1,5,11,10,36,3,Not applicable
+OPD319,2026-12-10,Paediatrics,Appointment,09:36,10:00,10:04,10:11,10:11,10:20,10:25,4,7,0,9,25,5,Late
+OPD320,2026-12-10,Dermatology,Walk-in,,10:03,10:06,10:13,10:13,10:25,10:34,3,7,0,12,31,4,Not applicable
+OPD321,2026-12-10,Orthopaedics,Walk-in,,10:03,10:11,10:15,10:40,10:49,10:57,8,4,25,9,54,4,Not applicable
+OPD322,2026-12-10,Orthopaedics,Walk-in,,10:06,10:13,10:19,10:49,11:01,11:07,7,6,30,12,61,4,Not applicable
+OPD323,2026-12-10,General Medicine,Walk-in,,10:06,10:15,10:22,10:27,10:40,10:48,9,7,5,13,42,4,Not applicable
+OPD324,2026-12-10,Paediatrics,Walk-in,,10:08,10:19,10:25,10:25,10:38,10:48,11,6,0,13,40,5,Not applicable
+OPD325,2026-12-10,Gynaecology,Appointment,10:00,10:15,10:22,10:26,10:26,10:39,10:47,7,4,0,13,32,4,On time
+OPD326,2026-12-10,General Medicine,Walk-in,,10:17,10:25,10:32,10:40,10:51,10:56,8,7,8,11,39,3,Not applicable
+OPD327,2026-12-10,General Medicine,Walk-in,,10:18,10:26,10:33,10:51,10:59,11:03,8,7,18,8,45,3,Not applicable
+OPD328,2026-12-10,General Medicine,Walk-in,,10:19,10:32,10:35,10:59,11:10,11:15,13,3,24,11,56,4,Not applicable
+OPD329,2026-12-10,Gynaecology,Walk-in,,10:22,10:33,10:36,10:39,10:52,10:57,11,3,3,13,35,3,Not applicable
+OPD330,2026-12-10,Paediatrics,Walk-in,,10:24,10:35,10:39,10:39,10:51,11:01,11,4,0,12,37,4,Not applicable
+OPD331,2026-12-10,Orthopaedics,Walk-in,,10:32,10:36,10:39,11:01,11:13,11:23,4,3,22,12,51,5,Not applicable
+OPD332,2026-12-10,Dermatology,Appointment,10:07,10:32,10:39,10:42,10:42,10:50,10:59,7,3,0,8,27,4,Late
+OPD333,2026-12-10,General Medicine,Appointment,10:43,10:34,10:39,10:46,11:10,11:23,11:30,5,7,24,13,56,4,On time
+OPD334,2026-12-10,Paediatrics,Walk-in,,10:35,10:42,10:45,10:51,11:03,11:12,7,3,6,12,37,4,Not applicable
+OPD335,2026-12-10,General Medicine,Walk-in,,10:38,10:45,10:48,11:23,11:31,11:36,7,3,35,8,58,4,Not applicable
+OPD336,2026-12-10,Paediatrics,Appointment,10:40,10:43,10:46,10:50,11:03,11:15,11:22,3,4,13,12,39,4,On time
+OPD337,2026-12-10,Orthopaedics,Walk-in,,10:46,10:48,10:54,11:13,11:21,11:29,2,6,19,8,43,5,Not applicable
+OPD338,2026-12-10,Dermatology,Appointment,11:13,10:54,10:54,11:00,11:00,11:12,11:18,0,6,0,12,24,5,Early outside window
+OPD339,2026-12-10,Paediatrics,Walk-in,,10:54,10:54,10:59,11:15,11:28,11:32,0,5,16,13,38,3,Not applicable
+OPD340,2026-12-10,Gynaecology,Walk-in,,10:56,10:59,11:02,11:02,11:13,11:22,3,3,0,11,26,5,Not applicable
+OPD341,2026-12-10,Gynaecology,Appointment,11:14,10:59,11:00,11:07,11:13,11:24,11:27,1,7,6,11,28,4,On time
+OPD342,2026-12-10,Orthopaedics,Appointment,11:02,11:00,11:02,11:06,11:21,11:29,11:39,2,4,15,8,39,4,On time
+OPD343,2026-12-10,Dermatology,Walk-in,,11:02,11:06,11:13,11:13,11:21,11:24,4,7,0,8,22,5,Not applicable
+OPD344,2026-12-10,General Medicine,Walk-in,,11:02,11:07,11:11,11:31,11:44,11:54,5,4,20,13,52,4,Not applicable
+OPD345,2026-12-10,General Medicine,Walk-in,,11:08,11:11,11:14,11:44,11:52,11:59,3,3,30,8,51,3,Not applicable
+OPD346,2026-12-10,General Medicine,Appointment,11:02,11:14,11:14,11:18,11:52,12:02,12:05,0,4,34,10,51,4,On time
+OPD347,2026-12-10,Orthopaedics,Walk-in,,11:15,11:15,11:21,11:29,11:37,11:44,0,6,8,8,29,5,Not applicable
+OPD348,2026-12-10,Orthopaedics,Walk-in,,11:17,11:18,11:25,11:37,11:46,11:55,1,7,12,9,38,4,Not applicable
+OPD349,2026-12-10,Gynaecology,Walk-in,,11:20,11:21,11:27,11:27,11:40,11:45,1,6,0,13,25,4,Not applicable
+OPD350,2026-12-10,General Medicine,Walk-in,,11:24,11:25,11:32,12:02,12:15,12:23,1,7,30,13,59,3,Not applicable
+OPD351,2026-12-10,Dermatology,Walk-in,,11:26,11:27,11:30,11:30,11:41,11:47,1,3,0,11,21,4,Not applicable
+OPD352,2026-12-10,Paediatrics,Appointment,11:24,11:29,11:30,11:35,11:35,11:47,11:56,1,5,0,12,27,4,On time
+OPD353,2026-12-10,Dermatology,Walk-in,,11:32,11:32,11:37,11:41,11:52,12:02,0,5,4,11,30,4,Not applicable
+OPD354,2026-12-10,Orthopaedics,Appointment,11:37,11:35,11:35,11:40,11:46,11:58,12:07,0,5,6,12,32,4,On time
+OPD355,2026-12-10,General Medicine,Walk-in,,11:37,11:37,11:44,12:15,12:28,12:37,0,7,31,13,60,2,Not applicable
+OPD356,2026-12-10,Dermatology,Walk-in,,11:43,11:43,11:50,11:52,12:02,12:08,0,7,2,10,25,4,Not applicable
+OPD357,2026-12-10,Paediatrics,Appointment,11:46,11:47,11:47,11:50,11:50,12:00,12:05,0,3,0,10,18,5,On time
+OPD358,2026-12-10,Paediatrics,Walk-in,,11:50,11:50,11:56,12:00,12:10,12:18,0,6,4,10,28,4,Not applicable
+OPD359,2026-12-10,General Medicine,Walk-in,,11:50,11:50,11:53,12:28,12:36,12:43,0,3,35,8,53,5,Not applicable
+OPD360,2026-12-10,Orthopaedics,Appointment,11:34,11:51,11:53,11:58,11:58,12:08,12:12,2,5,0,10,21,4,Late
+OPD361,2026-12-10,Gynaecology,Appointment,12:04,11:54,11:56,12:00,12:00,12:11,12:21,2,4,0,11,27,5,On time
+OPD362,2026-12-10,Orthopaedics,Appointment,11:52,11:55,11:58,12:01,12:08,12:16,12:20,3,3,7,8,25,4,On time
+OPD363,2026-12-10,Gynaecology,Walk-in,,11:56,12:00,12:07,12:11,12:23,12:31,4,7,4,12,35,5,Not applicable
+OPD364,2026-12-10,Paediatrics,Walk-in,,11:57,12:01,12:04,12:10,12:20,12:29,4,3,6,10,32,5,Not applicable
+OPD365,2026-12-10,Gynaecology,Appointment,12:10,11:59,12:04,12:07,12:23,12:36,12:42,5,3,16,13,43,4,On time
+OPD366,2026-12-10,General Medicine,Appointment,12:06,12:14,12:14,12:20,12:36,12:45,12:50,0,6,16,9,36,4,On time
+OPD367,2026-12-10,General Medicine,Walk-in,,12:14,12:14,12:19,12:45,12:56,13:01,0,5,26,11,47,3,Not applicable
+OPD368,2026-12-10,Dermatology,Appointment,12:16,12:15,12:19,12:23,12:23,12:34,12:41,4,4,0,11,26,5,On time
+OPD369,2026-12-10,Paediatrics,Appointment,12:14,12:23,12:23,12:29,12:29,12:37,12:45,0,6,0,8,22,5,On time
+OPD370,2026-12-10,Paediatrics,Walk-in,,12:29,12:29,12:35,12:37,12:49,12:55,0,6,2,12,26,5,Not applicable
+OPD371,2026-12-10,Orthopaedics,Walk-in,,12:33,12:33,12:36,12:36,12:45,12:52,0,3,0,9,19,4,Not applicable
+OPD372,2026-12-10,Orthopaedics,Walk-in,,12:38,12:38,12:44,12:45,12:55,13:04,0,6,1,10,26,5,Not applicable
+OPD373,2026-12-10,General Medicine,Appointment,12:58,12:42,12:42,12:48,12:56,13:06,13:15,0,6,8,10,33,4,Early outside window
+OPD374,2026-12-10,Gynaecology,Walk-in,,12:51,12:51,12:56,12:56,13:06,13:12,0,5,0,10,21,5,Not applicable
+OPD375,2026-12-10,General Medicine,Walk-in,,12:52,12:52,12:57,13:06,13:15,13:24,0,5,9,9,32,4,Not applicable
+OPD376,2026-12-10,General Medicine,Walk-in,,13:18,13:18,13:23,13:23,13:36,13:46,0,5,0,13,28,5,Not applicable
+OPD377,2026-12-10,Paediatrics,Walk-in,,13:23,13:23,13:28,13:28,13:39,13:46,0,5,0,11,23,5,Not applicable
+OPD378,2026-12-10,General Medicine,Walk-in,,13:46,13:46,13:51,13:51,13:59,14:05,0,5,0,8,19,5,Not applicable
+OPD379,2026-12-10,Orthopaedics,Walk-in,,13:53,13:53,14:00,14:00,14:08,14:18,0,7,0,8,25,5,Not applicable
+OPD380,2026-12-10,Orthopaedics,Appointment,13:55,13:54,13:54,14:00,14:08,14:18,14:22,0,6,8,10,28,5,On time
+OPD381,2026-12-10,Gynaecology,Appointment,13:46,13:56,14:00,14:04,14:04,14:17,14:24,4,4,0,13,28,5,On time
+OPD382,2026-12-10,Gynaecology,Walk-in,,13:56,14:00,14:04,14:17,14:30,14:39,4,4,13,13,43,5,Not applicable
+OPD383,2026-12-10,General Medicine,Appointment,14:10,13:58,14:04,14:07,14:07,14:18,14:28,6,3,0,11,30,5,On time
+OPD384,2026-12-10,General Medicine,Appointment,14:14,14:05,14:05,14:12,14:18,14:30,14:39,0,7,6,12,34,3,On time
+OPD385,2026-12-10,Gynaecology,Walk-in,,14:09,14:09,14:14,14:30,14:43,14:47,0,5,16,13,38,3,Not applicable
+OPD386,2026-12-10,Paediatrics,Walk-in,,14:10,14:12,14:16,14:16,14:29,14:37,2,4,0,13,27,5,Not applicable
+OPD387,2026-12-10,Orthopaedics,Appointment,14:07,14:11,14:14,14:21,14:21,14:29,14:38,3,7,0,8,27,5,On time
+OPD388,2026-12-10,Paediatrics,Walk-in,,14:13,14:16,14:19,14:29,14:37,14:41,3,3,10,8,28,5,Not applicable
+OPD389,2026-12-10,General Medicine,Appointment,14:20,14:17,14:19,14:23,14:30,14:42,14:48,2,4,7,12,31,4,On time
+OPD390,2026-12-10,General Medicine,Walk-in,,14:20,14:21,14:27,14:42,14:53,14:58,1,6,15,11,38,4,Not applicable
+OPD391,2026-12-10,Paediatrics,Walk-in,,14:23,14:23,14:26,14:37,14:48,14:52,0,3,11,11,29,5,Not applicable
+OPD392,2026-12-10,Orthopaedics,Appointment,14:08,14:24,14:26,14:32,14:32,14:40,14:44,2,6,0,8,20,5,Late
+OPD393,2026-12-10,Gynaecology,Appointment,14:14,14:26,14:27,14:32,14:43,14:53,15:03,1,5,11,10,37,5,On time
+OPD394,2026-12-10,Paediatrics,Walk-in,,14:29,14:32,14:37,14:48,14:59,15:03,3,5,11,11,34,5,Not applicable
+OPD395,2026-12-10,Orthopaedics,Appointment,14:46,14:52,14:52,14:58,14:58,15:08,15:12,0,6,0,10,20,4,On time
+OPD396,2026-12-10,General Medicine,Walk-in,,14:54,14:54,14:57,14:57,15:05,15:13,0,3,0,8,19,4,Not applicable
+OPD397,2026-12-10,Dermatology,Appointment,15:11,15:03,15:03,15:07,15:07,15:20,15:26,0,4,0,13,23,5,On time
+OPD398,2026-12-10,Orthopaedics,Appointment,15:15,15:05,15:05,15:12,15:12,15:21,15:29,0,7,0,9,24,5,On time
+OPD399,2026-12-10,General Medicine,Walk-in,,15:26,15:26,15:32,15:32,15:41,15:50,0,6,0,9,24,5,Not applicable
+OPD400,2026-12-10,Orthopaedics,Appointment,15:27,15:27,15:27,15:31,15:31,15:44,15:53,0,4,0,13,26,4,On time
+OPD401,2026-12-11,Paediatrics,Walk-in,,09:08,09:08,09:12,09:12,09:20,09:24,0,4,0,8,16,5,Not applicable
+OPD402,2026-12-11,Orthopaedics,Walk-in,,09:10,09:10,09:13,09:13,09:25,09:34,0,3,0,12,24,5,Not applicable
+OPD403,2026-12-11,General Medicine,Walk-in,,09:15,09:15,09:21,09:21,09:31,09:36,0,6,0,10,21,5,Not applicable
+OPD404,2026-12-11,Orthopaedics,Walk-in,,09:15,09:15,09:20,09:25,09:38,09:42,0,5,5,13,27,5,Not applicable
+OPD405,2026-12-11,General Medicine,Walk-in,,09:22,09:22,09:29,09:31,09:43,09:50,0,7,2,12,28,4,Not applicable
+OPD406,2026-12-11,Paediatrics,Appointment,09:24,09:24,09:24,09:29,09:29,09:38,09:44,0,5,0,9,20,5,On time
+OPD407,2026-12-11,General Medicine,Appointment,09:25,09:26,09:29,09:32,09:43,09:52,10:02,3,3,11,9,36,3,On time
+OPD408,2026-12-11,Paediatrics,Walk-in,,09:29,09:29,09:33,09:38,09:49,09:53,0,4,5,11,24,4,Not applicable
+OPD409,2026-12-11,Gynaecology,Walk-in,,09:30,09:32,09:37,09:37,09:47,09:52,2,5,0,10,22,5,Not applicable
+OPD410,2026-12-11,Paediatrics,Appointment,09:41,09:32,09:33,09:40,09:49,10:00,10:08,1,7,9,11,36,4,On time
+OPD411,2026-12-11,Orthopaedics,Walk-in,,09:33,09:37,09:43,09:43,09:51,09:54,4,6,0,8,21,4,Not applicable
+OPD412,2026-12-11,General Medicine,Appointment,09:11,09:34,09:40,09:43,09:52,10:02,10:08,6,3,9,10,34,3,Late
+OPD413,2026-12-11,Orthopaedics,Appointment,09:50,09:35,09:43,09:49,09:51,10:03,10:10,8,6,2,12,35,5,On time
+OPD414,2026-12-11,General Medicine,Walk-in,,09:37,09:43,09:49,10:02,10:15,10:24,6,6,13,13,47,3,Not applicable
+OPD415,2026-12-11,Orthopaedics,Walk-in,,09:42,09:49,09:56,10:03,10:15,10:20,7,7,7,12,38,4,Not applicable
+OPD416,2026-12-11,Gynaecology,Appointment,09:50,09:43,09:49,09:52,09:52,10:02,10:06,6,3,0,10,23,5,On time
+OPD417,2026-12-11,General Medicine,Walk-in,,09:52,09:52,09:56,10:15,10:27,10:35,0,4,19,12,43,5,Not applicable
+OPD418,2026-12-11,General Medicine,Appointment,09:46,09:52,09:56,10:03,10:27,10:40,10:44,4,7,24,13,52,5,On time
+OPD419,2026-12-11,Orthopaedics,Appointment,09:33,09:53,09:56,10:00,10:15,10:23,10:29,3,4,15,8,36,5,Late
+OPD420,2026-12-11,Paediatrics,Walk-in,,09:55,10:00,10:03,10:03,10:14,10:17,5,3,0,11,22,5,Not applicable
+OPD421,2026-12-11,Paediatrics,Walk-in,,10:00,10:03,10:07,10:14,10:22,10:25,3,4,7,8,25,5,Not applicable
+OPD422,2026-12-11,Orthopaedics,Walk-in,,10:03,10:03,10:06,10:23,10:32,10:42,0,3,17,9,39,4,Not applicable
+OPD423,2026-12-11,General Medicine,Walk-in,,10:03,10:06,10:13,10:40,10:52,10:59,3,7,27,12,56,4,Not applicable
+OPD424,2026-12-11,Dermatology,Walk-in,,10:03,10:07,10:12,10:12,10:21,10:28,4,5,0,9,25,4,Not applicable
+OPD425,2026-12-11,Paediatrics,Appointment,09:59,10:07,10:12,10:15,10:22,10:32,10:41,5,3,7,10,34,3,On time
+OPD426,2026-12-11,Orthopaedics,Walk-in,,10:08,10:13,10:18,10:32,10:45,10:49,5,5,14,13,41,5,Not applicable
+OPD427,2026-12-11,General Medicine,Walk-in,,10:08,10:15,10:21,10:52,11:04,11:12,7,6,31,12,64,2,Not applicable
+OPD428,2026-12-11,Dermatology,Walk-in,,10:10,10:18,10:24,10:24,10:36,10:41,8,6,0,12,31,4,Not applicable
+OPD429,2026-12-11,General Medicine,Walk-in,,10:11,10:21,10:25,11:04,11:14,11:18,10,4,39,10,67,2,Not applicable
+OPD430,2026-12-11,Paediatrics,Walk-in,,10:14,10:24,10:28,10:32,10:45,10:48,10,4,4,13,34,3,Not applicable
+OPD431,2026-12-11,General Medicine,Appointment,10:19,10:14,10:25,10:28,11:14,11:23,11:26,11,3,46,9,72,3,On time
+OPD432,2026-12-11,Paediatrics,Walk-in,,10:16,10:28,10:34,10:45,10:54,10:59,12,6,11,9,43,3,Not applicable
+OPD433,2026-12-11,Dermatology,Appointment,10:11,10:22,10:28,10:35,10:36,10:49,10:58,6,7,1,13,36,4,On time
+OPD434,2026-12-11,General Medicine,Appointment,10:14,10:22,10:34,10:38,11:23,11:34,11:42,12,4,45,11,80,2,On time
+OPD435,2026-12-11,Paediatrics,Walk-in,,10:29,10:35,10:42,10:54,11:04,11:08,6,7,12,10,39,3,Not applicable
+OPD436,2026-12-11,General Medicine,Walk-in,,10:29,10:38,10:42,11:34,11:43,11:46,9,4,52,9,77,4,Not applicable
+OPD437,2026-12-11,General Medicine,Appointment,10:23,10:29,10:42,10:45,11:43,11:54,12:01,13,3,58,11,92,2,On time
+OPD438,2026-12-11,General Medicine,Appointment,10:08,10:33,10:42,10:45,11:54,12:06,12:16,9,3,69,12,103,2,Late
+OPD439,2026-12-11,Dermatology,Walk-in,,10:40,10:45,10:49,10:49,10:59,11:06,5,4,0,10,26,5,Not applicable
+OPD440,2026-12-11,Orthopaedics,Appointment,10:32,10:45,10:45,10:51,10:51,11:01,11:11,0,6,0,10,26,5,On time
+OPD441,2026-12-11,General Medicine,Appointment,10:24,10:48,10:49,10:53,12:06,12:14,12:23,1,4,73,8,95,2,Late
+OPD442,2026-12-11,Gynaecology,Appointment,10:45,10:49,10:51,10:58,10:58,11:08,11:11,2,7,0,10,22,4,On time
+OPD443,2026-12-11,Paediatrics,Appointment,10:33,10:52,10:53,10:59,11:04,11:17,11:24,1,6,5,13,32,4,Late
+OPD444,2026-12-11,Dermatology,Appointment,10:58,10:52,10:58,11:05,11:05,11:14,11:23,6,7,0,9,31,3,On time
+OPD445,2026-12-11,Gynaecology,Walk-in,,10:55,10:59,11:03,11:08,11:21,11:28,4,4,5,13,33,3,Not applicable
+OPD446,2026-12-11,Gynaecology,Walk-in,,11:11,11:11,11:14,11:21,11:30,11:39,0,3,7,9,28,5,Not applicable
+OPD447,2026-12-11,Paediatrics,Walk-in,,11:16,11:16,11:22,11:22,11:35,11:39,0,6,0,13,23,4,Not applicable
+OPD448,2026-12-11,Orthopaedics,Walk-in,,11:17,11:17,11:24,11:24,11:33,11:42,0,7,0,9,25,4,Not applicable
+OPD449,2026-12-11,Gynaecology,Walk-in,,11:18,11:22,11:29,11:30,11:42,11:45,4,7,1,12,27,5,Not applicable
+OPD450,2026-12-11,Orthopaedics,Walk-in,,11:19,11:24,11:28,11:33,11:42,11:49,5,4,5,9,30,4,Not applicable
+OPD451,2026-12-11,Gynaecology,Appointment,11:14,11:19,11:28,11:33,11:42,11:53,12:01,9,5,9,11,42,5,On time
+OPD452,2026-12-11,General Medicine,Walk-in,,11:25,11:29,11:34,12:14,12:23,12:27,4,5,40,9,62,3,Not applicable
+OPD453,2026-12-11,Paediatrics,Walk-in,,11:26,11:33,11:37,11:37,11:49,11:53,7,4,0,12,27,5,Not applicable
+OPD454,2026-12-11,Orthopaedics,Walk-in,,11:26,11:34,11:37,11:42,11:51,12:01,8,3,5,9,35,5,Not applicable
+OPD455,2026-12-11,Dermatology,Appointment,11:39,11:30,11:37,11:42,11:42,11:53,11:57,7,5,0,11,27,5,On time
+OPD456,2026-12-11,Paediatrics,Walk-in,,11:32,11:37,11:41,11:49,12:00,12:07,5,4,8,11,35,5,Not applicable
+OPD457,2026-12-11,Dermatology,Walk-in,,11:36,11:41,11:46,11:53,12:01,12:05,5,5,7,8,29,5,Not applicable
+OPD458,2026-12-11,General Medicine,Appointment,11:25,11:37,11:42,11:47,12:23,12:36,12:39,5,5,36,13,62,3,On time
+OPD459,2026-12-11,Orthopaedics,Walk-in,,11:41,11:46,11:50,11:51,11:59,12:05,5,4,1,8,24,5,Not applicable
+OPD460,2026-12-11,General Medicine,Walk-in,,11:47,11:47,11:53,12:36,12:48,12:51,0,6,43,12,64,3,Not applicable
+OPD461,2026-12-11,Paediatrics,Walk-in,,11:47,11:50,11:55,12:00,12:09,12:12,3,5,5,9,25,5,Not applicable
+OPD462,2026-12-11,Dermatology,Walk-in,,11:53,11:53,11:59,12:01,12:13,12:19,0,6,2,12,26,4,Not applicable
+OPD463,2026-12-11,General Medicine,Appointment,11:35,11:53,11:55,12:01,12:48,12:56,13:01,2,6,47,8,68,2,Late
+OPD464,2026-12-11,Gynaecology,Appointment,11:43,11:56,11:59,12:02,12:02,12:11,12:16,3,3,0,9,20,5,On time
+OPD465,2026-12-11,Orthopaedics,Appointment,12:11,11:59,12:01,12:06,12:06,12:19,12:23,2,5,0,13,24,5,On time
+OPD466,2026-12-11,Orthopaedics,Walk-in,,12:00,12:02,12:05,12:19,12:27,12:31,2,3,14,8,31,4,Not applicable
+OPD467,2026-12-11,General Medicine,Appointment,12:12,12:16,12:16,12:22,12:56,13:05,13:09,0,6,34,9,53,3,On time
+OPD468,2026-12-11,Gynaecology,Appointment,12:04,12:19,12:19,12:22,12:22,12:33,12:36,0,3,0,11,17,5,On time
+OPD469,2026-12-11,General Medicine,Walk-in,,12:23,12:23,12:29,13:05,13:16,13:19,0,6,36,11,56,5,Not applicable
+OPD470,2026-12-11,General Medicine,Appointment,12:11,12:23,12:23,12:29,13:16,13:25,13:33,0,6,47,9,70,3,On time
+OPD471,2026-12-11,Orthopaedics,Walk-in,,12:36,12:36,12:41,12:41,12:51,13:01,0,5,0,10,25,5,Not applicable
+OPD472,2026-12-11,General Medicine,Appointment,13:24,13:08,13:08,13:11,13:25,13:37,13:43,0,3,14,12,35,4,Early outside window
+OPD473,2026-12-11,Gynaecology,Walk-in,,13:11,13:11,13:17,13:17,13:28,13:38,0,6,0,11,27,4,Not applicable
+OPD474,2026-12-11,Orthopaedics,Appointment,13:06,13:23,13:23,13:26,13:26,13:36,13:45,0,3,0,10,22,5,Late
+OPD475,2026-12-11,Orthopaedics,Walk-in,,13:31,13:31,13:35,13:36,13:49,13:55,0,4,1,13,24,4,Not applicable
+OPD476,2026-12-11,Gynaecology,Walk-in,,13:34,13:34,13:40,13:40,13:53,14:01,0,6,0,13,27,5,Not applicable
+OPD477,2026-12-11,Gynaecology,Appointment,13:47,13:36,13:36,13:43,13:53,14:04,14:12,0,7,10,11,36,4,On time
+OPD478,2026-12-11,Orthopaedics,Appointment,13:19,13:43,13:43,13:49,13:49,13:59,14:04,0,6,0,10,21,5,Late
+OPD479,2026-12-11,Gynaecology,Appointment,13:38,13:46,13:46,13:53,14:04,14:13,14:16,0,7,11,9,30,3,On time
+OPD480,2026-12-11,Orthopaedics,Walk-in,,13:55,13:55,14:01,14:01,14:13,14:21,0,6,0,12,26,5,Not applicable
+OPD481,2026-12-11,Gynaecology,Walk-in,,13:56,13:56,14:00,14:13,14:21,14:27,0,4,13,8,31,4,Not applicable
+OPD482,2026-12-11,Orthopaedics,Appointment,13:46,13:57,14:00,14:05,14:13,14:25,14:28,3,5,8,12,31,5,On time
+OPD483,2026-12-11,Gynaecology,Appointment,13:54,14:04,14:04,14:09,14:21,14:30,14:35,0,5,12,9,31,4,On time
+OPD484,2026-12-11,Paediatrics,Appointment,14:25,14:05,14:05,14:10,14:10,14:22,14:25,0,5,0,12,20,5,Early outside window
+OPD485,2026-12-11,Paediatrics,Walk-in,,14:11,14:11,14:18,14:22,14:34,14:39,0,7,4,12,28,5,Not applicable
+OPD486,2026-12-11,Orthopaedics,Walk-in,,14:27,14:27,14:33,14:33,14:45,14:52,0,6,0,12,25,5,Not applicable
+OPD487,2026-12-11,General Medicine,Walk-in,,14:28,14:28,14:34,14:34,14:42,14:46,0,6,0,8,18,4,Not applicable
+OPD488,2026-12-11,Paediatrics,Appointment,14:16,14:40,14:40,14:44,14:44,14:56,15:02,0,4,0,12,22,5,Late
+OPD489,2026-12-11,General Medicine,Walk-in,,14:41,14:41,14:44,14:44,14:54,15:00,0,3,0,10,19,5,Not applicable
+OPD490,2026-12-11,Orthopaedics,Walk-in,,14:42,14:44,14:49,14:49,15:02,15:07,2,5,0,13,25,5,Not applicable
+OPD491,2026-12-11,Orthopaedics,Walk-in,,14:42,14:44,14:47,15:02,15:10,15:15,2,3,15,8,33,4,Not applicable
+OPD492,2026-12-11,General Medicine,Appointment,14:29,14:50,14:50,14:53,14:54,15:06,15:14,0,3,1,12,24,5,Late
+OPD493,2026-12-11,Paediatrics,Walk-in,,14:57,14:57,15:03,15:03,15:15,15:19,0,6,0,12,22,5,Not applicable
+OPD494,2026-12-11,General Medicine,Appointment,14:43,14:58,14:58,15:03,15:06,15:16,15:21,0,5,3,10,23,5,On time
+OPD495,2026-12-11,Paediatrics,Walk-in,,15:07,15:07,15:13,15:15,15:28,15:36,0,6,2,13,29,5,Not applicable
+OPD496,2026-12-11,General Medicine,Walk-in,,15:07,15:07,15:14,15:16,15:29,15:37,0,7,2,13,30,4,Not applicable
+OPD497,2026-12-11,Dermatology,Walk-in,,15:11,15:13,15:20,15:20,15:29,15:38,2,7,0,9,27,5,Not applicable
+OPD498,2026-12-11,Dermatology,Appointment,14:51,15:16,15:16,15:21,15:29,15:38,15:43,0,5,8,9,27,5,Late
+OPD499,2026-12-11,Orthopaedics,Walk-in,,15:18,15:20,15:27,15:27,15:35,15:40,2,7,0,8,22,5,Not applicable
+OPD500,2026-12-11,General Medicine,Walk-in,,15:23,15:23,15:30,15:30,15:39,15:43,0,7,0,9,20,5,Not applicable

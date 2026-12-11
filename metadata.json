@@ -1,0 +1,6 @@
+{
+  "name": "SmartOPD AI",
+  "description": "Intelligent Hospital OPD Management System for Aarogya Multispeciality Hospital featuring Patient Assistant, Receptionist Queue Desk, Hospital Administrator Analytics, CSV/Excel validation, and Gemini AI operational insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
